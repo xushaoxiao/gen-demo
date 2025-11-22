@@ -1,0 +1,35 @@
+# This file is used in the base images to accelerate the installation of dependencies.
+# It lists the minimum set of dependencies required for the project.
+# For the actual requirements, please refer to the requirements.txt in the project directory.
+
+# Base requirements
+gradio==5.29.0
+fastapi==0.115.12
+uvicorn==0.34.2
+typer==0.15.3
+dynaconf==3.2.11
+jinja2==3.1.6
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart==0.0.20
+psycopg2-binary==2.9.10
+py-apollo-client==0.0.2
+python-dotenv==1.0.1
+
+# http
+aiohttp==3.11.18
+
+# pydantic
+pydantic==2.11.4
+
+# image processing
+Pillow>=10.0.0
+
+# video processing
+moviepy==1.0.3
+
+## gemini
+google-api-core>=2.24.2
+google-cloud-translate>=3.20.2
+google-cloud-aiplatform>=1.38
+google-genai>=1.51.0
